@@ -1,0 +1,9 @@
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: var(--card);
+  color: var(--text);
+  z-index: 100;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}

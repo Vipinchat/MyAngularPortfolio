@@ -1,0 +1,11 @@
+
+<div class="container my-5" data-aos="fade-up">
+    <div class="container-card">
+        <h4>About Me</h4>
+        <p>{{resume.data.summary}}</p>
+        <h6 class="mt-3">Technical SnapShot</h6>
+        <div class="d-flex gap-2 flex-wrap mt-2">
+            <span class="chip" *ngFor="let t of resume.data.techList">{{t}}</span>
+        </div>
+    </div>
+</div>

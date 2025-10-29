@@ -1,0 +1,23 @@
+.container-card {
+  background: var(--card);
+  color: var(--text);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn.view-btn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn.view-btn:hover {
+  background-color: var(--accent);
+  color: white;
+}
+
+.text-danger {
+  color: var(--accent) !important;
+}

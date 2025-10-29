@@ -1,0 +1,14 @@
+<div class="container my-5" data-aos="fade-up">
+  <div class="container-card">
+    <h4>Skills</h4>
+    <div class="mt-3" id="skills">
+      <div class="mb-3" *ngFor="let s of resume.data.skills; index as i">
+        <div class="d-flex justify-content-between">
+          <div><strong>{{ s.name }}</strong></div>
+          <div class="small text-muted">{{ s.level }}%</div>
+        </div>
+        <div class="skill mt-2"><i [style.width.%]="s.level"></i></div>
+      </div>
+    </div>
+  </div>
+</div>
